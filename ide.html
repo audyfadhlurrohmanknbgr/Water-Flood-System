@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pelampung memberi tanda | Waterfall System</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
+</head>
+<body class="journey-page">
+<header class="journey-header"><a class="brand" href="./index.html" aria-label="Waterfall System, kembali ke halaman pembuka"><span class="brand-mark" aria-hidden="true">≈</span><span>Waterfall System</span></a></header>
+<main class="container journey-main">
+<p class="eyebrow">BAB IDE</p><h1>Pelampung memberi tanda</h1>
+<p class="intro journey-intro">Coba tombol untuk melihat perpindahan air, pelampung, dan sinyal buzzer.</p>
+<div class="chapter-grid"><div class="letter"><h2>Cara sensor membaca air</h2><p>Bayangkan pelampung seperti cincin yang bisa bergeser di batang. Saat air naik, cincin ikut terangkat. Pada batas yang dipasang, sensor mengirim perubahan sinyal ke ESP32. ESP32 menampilkan Waspada dan menyalakan buzzer.</p><p>Ketika air surut dan pelampung turun, status kembali Aman.</p></div><div class="demo" data-demo="2">
+<div class="demo-heading"><span>Status simulasi</span><strong data-status data-level="aman" aria-live="polite">Aman</strong></div>
+<div class="tank lesson-tank" data-tank aria-hidden="true"><div class="water"></div><div class="threshold single"><span>Batas sensor</span></div><div class="stem"></div><div class="float-marker"></div></div>
+<input type="hidden" id="uji-pelampung" data-height value="20">
+<div class="answers"><button class="outline" type="button" data-water="80">Naikkan air</button><button class="outline" type="button" data-water="20">Turunkan air</button></div><p class="alarm-copy" data-alarm>Pelampung turun. Buzzer simulasi diam.</p><button class="outline sound-button" type="button" data-sound aria-pressed="false">Nyalakan suara simulasi</button>
+</div></div><section class="activity" data-activity><h2>Uji pelampung</h2><p>Naikkan air sampai status berubah. Setelah itu, gerakkan air supaya buzzer diam lagi. Apa yang kamu lakukan?</p><div class="answers"><button class="outline" type="button" data-feedback="Tepat! Pelampung ikut turun. ESP32 dapat membaca bahwa air kembali di bawah batas.">Turunkan air</button><button class="outline" type="button" data-feedback="Coba tekan Turunkan air dan amati kapan tanda Waspada hilang.">Naikkan air lagi</button></div><p class="feedback" role="status" aria-live="polite"></p></section>
+<div class="page-actions"><a class="outline" href="./hujan.html">Kembali ke Hujan</a><a class="primary" href="./misi.html">Lanjut ke bab Misi</a></div>
+</main>
+</body>
+</html>
+
